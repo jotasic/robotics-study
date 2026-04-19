@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# 바이너리 파일 (명시적으로 지정)
+*.stl binary
+*.dae binary
+*.png binary
+*.jpg binary
+*.pdf binary
+
+# Jupyter 노트북은 텍스트로 다루되 diff에서 제외
+*.ipynb text

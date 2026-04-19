@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.python-version
+
+# uv
+# (uv.lock은 커밋함)
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ROS2 빌드 아티팩트
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 3D 메쉬 (필요 시 Git LFS로 전환 고려)
+# *.stl
+# *.dae
